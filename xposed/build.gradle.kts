@@ -25,6 +25,7 @@ android {
 }
 
 dependencies {
+    add("testImplementation", "junit:junit:4.13.2")
     implementation(projects.external.axml)
     implementation(projects.hiddenapi.bridge)
     implementation(projects.services.daemonService)

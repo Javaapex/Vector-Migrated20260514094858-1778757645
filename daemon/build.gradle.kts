@@ -97,6 +97,7 @@ android.applicationVariants.all {
 }
 
 dependencies {
+    add("testImplementation", "junit:junit:4.13.2")
   implementation(libs.agp.apksig)
   implementation(libs.gson)
   implementation(libs.picocli)
